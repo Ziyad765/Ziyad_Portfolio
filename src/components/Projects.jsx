@@ -1,6 +1,6 @@
 
 import React from "react";
-import vpn from '../assets/vpn.png'
+
 import eniac from '../assets/eniac.jpg'
 import PostCare from '../assets/PostCare.png'
 
