@@ -63,18 +63,46 @@ const Projects = () => {
 
 export const project = [
     {
-        title:'Eniac',
-        description:'ENIAC is an AI robot developed using Raspberry Pi 4B and Python, created by a team of Computer Science and Design students. It features advanced speech recognition and text-to-speech capabilities through Google’s AI modules and AIML for natural language processing. ENIAC showcases the integration of hardware and software for interactive, intelligent robotics solutions.',
+        title: 'AI-Powered Presentation System',
+        description: 'Developed a real-time, gesture-driven web app to reduce presenter cognitive load and anxiety. Features include Vision-Language Model for semantic analysis, real-time hand tracking with MediaPipe, and browser-based keyword spotting for content tracking.',
         image: {eniac},
-        git:'https://www.linkedin.com/posts/ziyad-ahammed-12995b212_excited-to-share-our-latest-achievement-activity-7224309957150588928-Fx73?utm_source=share&utm_medium=member_desktop',
-        technologies:['Raspberry Pi 4B' ,'RRaspberry Pi OS' , 'Python' , 'AIML' , 'GTTS']
+        git: 'https://github.com/Ziyad765',
+        technologies: ['VLM', 'MediaPipe', 'Real-time Processing', 'Gesture Recognition', 'Speech Analysis']
     },
     {
-        title:'PostCare',
-        description:'PostCare is a platform designed to support individuals experiencing postpartum depression. It offers anonymous chat, therapist appointments, personalized exercise and diet plans, and essential resources. Our goal is to create a safe, inclusive space for healing, raise awareness, reduce stigma, and empower new mothers through comprehensive support.',
+        title: 'ENIAC',
+        description: 'An AI-powered robot using Raspberry Pi 4B and Python that can engage in natural conversations. Integrated speech recognition, text-to-speech, and natural language processing for interactive communication. Successfully showcased at UDYAMA 1.0.',
+        image: {eniac},
+        git: 'https://github.com/Ziyad765/ENIAC',
+        technologies: ['Raspberry Pi', 'Python', 'AI', 'Speech Recognition', 'NLP']
+    },
+    {
+        title: 'MoodBot',
+        description: 'Created an AI chatbot that detects users\' emotions through facial recognition and responds with appropriate humor. Implemented real-time emotion detection using OpenCV and FER, with speech capabilities.',
         image: {copeople},
-        git:"https://www.linkedin.com/posts/ziyad-ahammed-12995b212_wiehack-40-a-36-hour-hybrid-hackathon-activity-7224326583388401664-OeVd?utm_source=share&utm_medium=member_desktop",
-        technologies:[ 'HTML', 'CSS' , 'Node.js' , 'Socket.io' , 'AI and Machine Learning']
+        git: 'https://github.com/Ziyad765/MoodBot',
+        technologies: ['OpenCV', 'FER', 'AI', 'Python', 'Tkinter']
+    },
+    {
+        title: 'Smart Commerce Platform',
+        description: 'AI-powered commerce platform that optimizes pricing in real-time and predicts stock needs. Used XGBoost algorithms to forecast demand, reducing inventory mismanagement by 25%. Won special mention award at PiHack 2.0.',
+        image: {copeople},
+        git: 'https://github.com/Ziyad765/RAPID_CODERS_PIHACK',
+        technologies: ['XGBoost', 'AI', 'Machine Learning', 'Data Analysis']
+    },
+    {
+        title: 'PostCare',
+        description: 'A supportive application for new mothers dealing with postpartum depression. Built with HTML, CSS, Node.js, and Socket.io. Reached finals at WIEHACK 4.0. Focused on creating an empathetic user experience.',
+        image: {copeople},
+        git: 'https://github.com/Ziyad765/85_NAAZ',
+        technologies: ['HTML', 'CSS', 'Node.js', 'Socket.io', 'Mental Health']
+    },
+    {
+        title: 'Eventify',
+        description: 'Event discovery and ticketing platform with personalized AI recommendations. Features include ticket sales tracking, social networking, and gamification for enhanced user engagement.',
+        image: {copeople},
+        git: 'https://github.com/Ziyad765/Eventify',
+        technologies: ['React.js', 'Firebase', 'MongoDB', 'Node.js']
     }
 ]
 
